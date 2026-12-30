@@ -70,7 +70,7 @@
     <div><h2>Book a table</h2><p>We hold tables for fifteen minutes. For more than eight people, please call.</p></div>
     <form id="book-form">
       <label for="guest">Name<input id="guest" name="guest" autocomplete="name" required maxlength="60"></label>
-      <label for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9+() \-]{7,20}" title="Digits, spaces, + ( ) and - only"></label>
+      <label for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9+\(\) \-]{7,20}" title="Digits, spaces, + ( ) and - only"></label>
       <label for="date">Day<input id="date" name="date" type="date" required aria-describedby="date-note"></label>
       <label for="time">Time<select id="time" name="time" required></select></label>
       <label for="guests">People<select id="guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
